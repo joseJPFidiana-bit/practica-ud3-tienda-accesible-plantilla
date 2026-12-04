@@ -1,10 +1,10 @@
 # Olivar de la Sierra · Práctica UD3 (accesibilidad de una tienda online)
 
-Nombre y apellidos:
+Nombre y apellidos: José Jiménez Prieto
 
 ## Enlaces
 
-- Repositorio:
+- Repositorio: https://github.com/joseJPFidiana-bit/practica-ud3-tienda-accesible-plantilla.git
 - Página publicada (GitHub Pages):
 
 ## 1. Las 15 mejoras
@@ -13,8 +13,8 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 
 | Nº | Dónde | Qué he cambiado | Criterio WCAG (nº y nivel) | Por qué (problema y a quién ayuda) |
 |----|-------|-----------------|----------------------------|-------------------------------------|
-| 1 | | | | |
-| 2 | | | | |
+| 1 |index.html <html> | añadi lang="es" | 3.1.1 Idiomna de la pagina (A) | Sin idioma, el lector de pantalla leia el español con pronuncacion inglesa y no se entendía . Ayuda a personas ciegas o con baja vision |
+| 2 | index.html <title> | Cambie 'Document' por un titulo mas adecuado | 2.4.2 Titulado de paginas (A) | Una pestaña llamada "Document" no dice nada. Ayuda aquien usa lector de pantalla y a quien pueda tener muchas pestañas abiertas |
 | 3 | | | | |
 | 4 | | | | |
 | 5 | | | | |
@@ -41,15 +41,18 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 
 - Resultado **antes** de mis cambios (nº de errores o puntuación):
+    Una puntuacion de 58 en accesibilidad
 - Resultado **después** de mis cambios:
 - Problemas que la herramienta **no** detectó y que encontraste tú (indica cuáles y cómo los encontraste):
+    -El moverte por la pagina con el tab no tiene un foco que indique por donde vas.    
+    -Al hacer zoom al 200% aparece una barra para dezplazamiento lateral
 
 ## 4. Pruebas manuales
 
 (Marca con una X lo que has comprobado y anota qué has visto.)
 
-- [ ] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio):
-- [ ] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px):
+- [x] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio):
+- [x] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px):
 - [ ] Probar el formulario con errores (vacío y con un correo sin @):
 - [ ] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto:
 
