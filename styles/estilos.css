@@ -95,8 +95,10 @@ a { color: #5F6F1E; }
 
 /* Tabla */
 .tabla { border-collapse: collapse; width: 100%; font-size: 14px; }
-.tabla td { padding: 10px 14px; border: 1px solid #dddddd; }
-.tabla__fila--cabecera td { background: #2B3318; color: #ffffff; font-weight: bold; }
+.tabla caption { text-align: left; font-weight: bold; padding-bottom: 8px; }
+.tabla th, .tabla td { padding: 10px 14px; border: 1px solid #dddddd; text-align: left; }
+.tabla thead th { background: #2B3318; color: #ffffff; }
+.tabla tbody th { font-weight: bold; }
 
 /* Formulario */
 .formulario { display: flex; flex-direction: column; gap: 12px; max-width: 520px; }
@@ -115,3 +117,10 @@ a { color: #5F6F1E; }
 .pie { margin-top: 48px; padding: 24px 0; background: #f2f2f2; text-align: center; }
 .pie__texto { margin: 0 0 4px; font-size: 12px; color: #595959; }
 .pie__enlace { color: #595959; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.salto { position: absolute; left: 8px; top: -60px; padding: 8px 14px; background: #2B3318; color: #ffffff; z-index: 10; }
+.salto:focus { top: 8px; }
+.formulario label { font-weight: bold; color: #2B3318; }
+.formulario__error { color: #B00020; font-size: 0.875rem; min-height: 0; }
+.formulario__control[aria-invalid="true"] { border-color: #B00020; border-width: 2px; }
