@@ -19,7 +19,7 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 | 4 | index.html, cabecera, menú, contenido y pie | Sustituí los div por header, nav, main y footer. | 1.3.1 Información y relaciones (A) | Sin zonas, un lector de pantalla no puede saltar al menú o al contenido. Ayuda a personas ciegas. |
 | 5 | index.html, títulos | El título principal pasó de div a h1, las secciones de h4 a h2 y los productos a h3 | 1.3.1 Información y relaciones (A) | El esquema estaba roto y se saltaba niveles. Ayuda a quien navega por títulos con lector de pantalla. |
 | 6 | index.html, inicio del <body> | Añadí un enlace "Saltar al contenido" que aparece al recibir foco. | 2.4.1 Evitar bloques (A) | Había que pasar por el logo y 4 enlaces en cada página. Ayuda a quien usa teclado y a personas con movilidad reducida. |
-| 7 | | | | |
+| 7 | index.html, enlaces "haz clic aquí" y "Más información" | Texto claro ("Descargar el catálogo completo") y texto oculto con el nombre del producto en cada "Más información". | 2.4.4 Propósito de los enlaces (en contexto) (A) | Fuera de su frase no se entendía a dónde llevaban. Ayuda a quien lista los enlaces con lector de pantalla. |
 | 8 | | | | |
 | 9 | | | | |
 | 10 | | | | |
