@@ -15,7 +15,7 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 |----|-------|-----------------|----------------------------|-------------------------------------|
 | 1 |index.html <html> | añadi lang="es" | 3.1.1 Idiomna de la pagina (A) | Sin idioma, el lector de pantalla leia el español con pronuncacion inglesa y no se entendía . Ayuda a personas ciegas o con baja vision |
 | 2 | index.html <title> | Cambie 'Document' por un titulo mas adecuado | 2.4.2 Titulado de paginas (A) | Una pestaña llamada "Document" no dice nada. Ayuda aquien usa lector de pantalla y a quien pueda tener muchas pestañas abiertas |
-| 3 | | | | |
+| 3 | index.html, <img> del logo y de los 3 productos | Alt descriptivo en los productos y "Olivar de la Sierra, ir al inicio" en el logo (antes ponía "logo.png"). | 1.1.1 Contenido no textual (A) | El lector leía el nombre del fichero o no decía nada. Ayuda a personas ciegas. |
 | 4 | | | | |
 | 5 | | | | |
 | 6 | | | | |
