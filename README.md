@@ -53,7 +53,7 @@ Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 
 (Marca con una X lo que has comprobado y anota qué has visto.)
 
-- [x] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio): El moverte por la pagina con el tab no tiene un foco que indique por donde vas
+- [x] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio): El moverte por la pagina con el tab no tiene un foco que indique por donde vas , se saltan algunas opciones y para llegar al contenido tienes que hacer varios saltos
 - [x] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px): Al hacer zoom al 200% aparece una barra para dezplazamiento lateral
 - [x] Probar el formulario con errores (vacío y con un correo sin @): si se deja vacio te avisa de hay error , pero si el correo lo dejas sin @ te deja enviarlo
 - [x] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto: El lector leia los nombres de los ficheros o directamente no decia nada
