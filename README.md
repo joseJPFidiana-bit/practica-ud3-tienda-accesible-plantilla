@@ -43,10 +43,12 @@ Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 - Resultado **antes** de mis cambios (nº de errores o puntuación):
     Una puntuacion de 58 en accesibilidad
 - Resultado **después** de mis cambios:
+    Una puntuacion de 100 en accesibilidad
 - Problemas que la herramienta **no** detectó y que encontraste tú (indica cuáles y cómo los encontraste):
-    -El moverte por la pagina con el tab no tiene un foco que indique por donde vas.    
+    -El moverte por la pagina con el tab no tiene un foco que indique por donde vas , se saltan algunas opciones y para llegar al contenido tienes que hacer varios saltos
     -Al hacer zoom al 200% aparece una barra para dezplazamiento lateral
-
+    -El titulo de la pagina es document
+    -En el formulario si tienes un fallo se pone en rojo los campos obligatorios pero no te dice en cual tienes la equivocacion
 ## 4. Pruebas manuales
 
 (Marca con una X lo que has comprobado y anota qué has visto.)
