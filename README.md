@@ -58,7 +58,18 @@ Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 
 ## 5. Reflexión
 
-1. ¿Qué mejora crees que beneficia a más tipos de usuarios? Razónalo:
-2. ¿Por qué un `<div onclick="...">` no equivale a un `<button>`? Pon al menos tres diferencias:
+1. ¿Qué mejora crees que beneficia a más tipos de usuarios? Razónalo: 
+- El contraste de color. Ayuda a personas con baja visión, daltonismo y mayores, y también a cualquiera que use el móvil al sol o con poco brillo.
+2. ¿Por qué un `<div onclick="...">` no equivale a un `<button>`? Pon al menos tres diferencias: 
+- El `<div>` no recibe foco con Tab ni se activa con Enter o Espacio, y el `<button>` sí.
+- El lector de pantalla no anuncia el `<div>` como botón, y el `<button>` se anuncia con su rol y nombre.
+- En un formulario, el `<button type="submit"> `envía el formulario sin código extra y se puede deshabilitar. El `<div>` no.
 3. ¿Qué no puede detectar una herramienta automática y por qué sigue siendo necesaria la revisión manual?
+Una herramienta automática solo comprueba reglas que se pueden medir con código: si existe un alt, si hay lang, si una etiqueta está asociada a un campo o si el contraste baja de un número y por eso es necesaria la revision manual por que la herramienta no puede juzgar si el contenido tiene sentido para una persona.
 4. ¿Qué nivel de conformidad WCAG (A, AA o AAA) crees que cumple ahora la página? ¿Qué más comprobarías para afirmarlo?
+Creo que la página cumple el nivel AA, porque he corregido los criterios A y los AA que tocaban (contraste, foco, reflow y zoom). 
+Para afirmarlo comprobaría lo siguiente:
+
+- Volver a pasar axe, WAVE o Lighthouse y el validador del W3C.
+- Probar con teclado, zoom al 200 % y 400 %, lector de pantalla y un móvil real.
+- Revisar el contraste de todos los estados y el espaciado de texto.
