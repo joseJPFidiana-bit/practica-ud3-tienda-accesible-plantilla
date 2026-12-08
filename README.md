@@ -24,7 +24,7 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 | 9 | estilos.css, colores del texto, enlaces, precio, botón, pie y bordes | Tonos más oscuros (texto #595959, enlaces #5F6F1E, precio #8A5A00, texto del botón #2B3318, bordes #767676). | 1.4.3 Contraste (AA) y 1.4.11 Contraste no textual (AA) | El gris #999 sobre blanco tenía contraste de unos 2,8:1. Ayuda a personas con baja visión o daltonismo y a quien usa el móvil al sol. |
 | 10 | index.html, meta viewport | Quité maximum-scale=1 y user-scalable=no | 1.4.4 Cambio de tamaño del texto (AA) | Impedía ampliar con el móvil. Ayuda a personas con baja visión. |
 | 11 | estilos.css, anchos en px y tamaños de letra fijos | max-width, flex-wrap, rem, interlineado relativo y una media query para móvil. | 1.4.10 Reflow (AA) | Al 400 % o a 320 px había que desplazarse en horizontal. Ayuda a personas con baja visión. |
-| 12 | | | | |
+| 12 | index.html, tabla de envío | Añadí caption, thead, th scope="col" y th scope="row" en lugar de td. | 1.3.1 Información y relaciones (A) | El lector no sabía a qué zona, plazo o precio correspondía cada celda. Ayuda a personas ciegas. |
 | 13 | | | | |
 | 14 | | | | |
 | 15 | | | | |
