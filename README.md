@@ -16,9 +16,9 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 | 1 |index.html <html> | añadi lang="es" | 3.1.1 Idiomna de la pagina (A) | Sin idioma, el lector de pantalla leia el español con pronuncacion inglesa y no se entendía . Ayuda a personas ciegas o con baja vision |
 | 2 | index.html <title> | Cambie 'Document' por un titulo mas adecuado | 2.4.2 Titulado de paginas (A) | Una pestaña llamada "Document" no dice nada. Ayuda aquien usa lector de pantalla y a quien pueda tener muchas pestañas abiertas |
 | 3 | index.html, <img> del logo y de los 3 productos | Alt descriptivo en los productos y "Olivar de la Sierra, ir al inicio" en el logo (antes ponía "logo.png"). | 1.1.1 Contenido no textual (A) | El lector leía el nombre del fichero o no decía nada. Ayuda a personas ciegas. |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
+| 4 | index.html, cabecera, menú, contenido y pie | Sustituí los <div> por <header>, <nav>, <main> y <footer>. | 1.3.1 Información y relaciones (A) | Sin zonas, un lector de pantalla no puede saltar al menú o al contenido. Ayuda a personas ciegas. |
+| 5 | index.html, títulos | El título principal pasó de <div> a <h1>, las secciones de <h4> a <h2> y los productos a <h3> | 1.3.1 Información y relaciones (A) | El esquema estaba roto y se saltaba niveles. Ayuda a quien navega por títulos con lector de pantalla. |
+| 6 | index.html, inicio del <body> | Añadí un enlace "Saltar al contenido" que aparece al recibir foco. | 2.4.1 Evitar bloques (A) | Había que pasar por el logo y 4 enlaces en cada página. Ayuda a quien usa teclado y a personas con movilidad reducida. |
 | 7 | | | | |
 | 8 | | | | |
 | 9 | | | | |
@@ -51,10 +51,10 @@ Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 
 (Marca con una X lo que has comprobado y anota qué has visto.)
 
-- [x] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio):
-- [x] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px):
+- [x] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio): El moverte por la pagina con el tab no tiene un foco que indique por donde vas
+- [x] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px): Al hacer zoom al 200% aparece una barra para dezplazamiento lateral
 - [ ] Probar el formulario con errores (vacío y con un correo sin @):
-- [ ] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto:
+- [x] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto: El lector leia los nombres de los ficheros o directamente no decia nada
 
 ## 5. Reflexión
 
