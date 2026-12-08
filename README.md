@@ -22,7 +22,7 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 | 7 | index.html, enlaces "haz clic aquí" y "Más información" | Texto claro ("Descargar el catálogo completo") y texto oculto con el nombre del producto en cada "Más información". | 2.4.4 Propósito de los enlaces (en contexto) (A) | Fuera de su frase no se entendía a dónde llevaban. Ayuda a quien lista los enlaces con lector de pantalla. |
 | 8 | estilos.css, *:focus | Quité outline: none y añadí :focus-visible con un contorno oscuro. | 2.4.7 Foco visible (AA) | Con Tab no se veía dónde estaba el foco. Ayuda a quien navega con teclado. |
 | 9 | estilos.css, colores del texto, enlaces, precio, botón, pie y bordes | Tonos más oscuros (texto #595959, enlaces #5F6F1E, precio #8A5A00, texto del botón #2B3318, bordes #767676). | 1.4.3 Contraste (AA) y 1.4.11 Contraste no textual (AA) | El gris #999 sobre blanco tenía contraste de unos 2,8:1. Ayuda a personas con baja visión o daltonismo y a quien usa el móvil al sol. |
-| 10 | index.html, <meta viewport> | Quité maximum-scale=1 y user-scalable=no | 1.4.4 Cambio de tamaño del texto (AA) | Impedía ampliar con el móvil. Ayuda a personas con baja visión. |
+| 10 | index.html, meta viewport | Quité maximum-scale=1 y user-scalable=no | 1.4.4 Cambio de tamaño del texto (AA) | Impedía ampliar con el móvil. Ayuda a personas con baja visión. |
 | 11 | estilos.css, anchos en px y tamaños de letra fijos | max-width, flex-wrap, rem, interlineado relativo y una media query para móvil. | 1.4.10 Reflow (AA) | Al 400 % o a 320 px había que desplazarse en horizontal. Ayuda a personas con baja visión. |
 | 12 | | | | |
 | 13 | | | | |
