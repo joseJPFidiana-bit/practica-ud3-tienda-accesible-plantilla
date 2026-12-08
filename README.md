@@ -25,8 +25,8 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 | 10 | index.html, meta viewport | Quité maximum-scale=1 y user-scalable=no | 1.4.4 Cambio de tamaño del texto (AA) | Impedía ampliar con el móvil. Ayuda a personas con baja visión. |
 | 11 | estilos.css, anchos en px y tamaños de letra fijos | max-width, flex-wrap, rem, interlineado relativo y una media query para móvil. | 1.4.10 Reflow (AA) | Al 400 % o a 320 px había que desplazarse en horizontal. Ayuda a personas con baja visión. |
 | 12 | index.html, tabla de envío | Añadí caption, thead, th scope="col" y th scope="row" en lugar de td. | 1.3.1 Información y relaciones (A) | El lector no sabía a qué zona, plazo o precio correspondía cada celda. Ayuda a personas ciegas. |
-| 13 | | | | |
-| 14 | | | | |
+| 13 | index.html, botones "Añadir al carrito" y "Enviar mensaje" | Cambié los div onclick por button (el de enviar es type="submit"). | 2.1.1 Teclado (A) y 4.1.2 Nombre, función, valor (A) | Un div no recibe foco, no se activa con Enter o Espacio y no se anuncia como botón. Ayuda a quien usa teclado o lector de pantalla. |
+| 14 | index.html, campos del formulario | label for visible en cada campo, type="email" y type="tel", y autocomplete. | 1.3.1 (A), 3.3.2 Etiquetas o instrucciones (A) y 1.3.5 Identificar el propósito (AA) | El placeholder desaparece al escribir y el lector no anunciaba el nombre del campo. Ayuda a personas ciegas, con problemas de memoria o con dificultades motrices |
 | 15 | | | | |
 
 ## 2. Retos extra (opcional)
@@ -53,7 +53,7 @@ Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 
 - [x] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio): El moverte por la pagina con el tab no tiene un foco que indique por donde vas
 - [x] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px): Al hacer zoom al 200% aparece una barra para dezplazamiento lateral
-- [ ] Probar el formulario con errores (vacío y con un correo sin @):
+- [x] Probar el formulario con errores (vacío y con un correo sin @): si se deja vacio te avisa de hay error , pero si el correo lo dejas sin @ te deja enviarlo
 - [x] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto: El lector leia los nombres de los ficheros o directamente no decia nada
 
 ## 5. Reflexión
